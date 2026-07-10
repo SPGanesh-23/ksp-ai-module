@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+scikit-learn
+xgboost
+openai
+openai-whisper
+gtts
+pydantic
